@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>
+*{
+	margin:0;
+	padding:0;
+}
+body{
+ background:gray;
+ font-size:14px;  
+    font-family:'poppins',sans-serif;
+    }
+
+.main{
+  width:100%;
+  background:grey;
+ background-position:center;
+ background-size:cover;
+ height:140vh;
+   
+}
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a{
+    text-decoration:none;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+}
+
+ul li a:hover{
+    color: orange;
+    }
+    .search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+}
+.container{
+       width: 80%;
+       margin: 50px auto;
+          }
+.contact-box{
+             background:#FFF;
+				 display:flex;
+            }
+.contact-left{
+              flex-basis:60%;
+				  padding:40px 60px;
+
+				}
+.contact-right{
+              flex-basis:40%;
+				  padding:40px;
+				  background:black;
+			     color:#fff;
+				}
+h1{
+    margin-bottom:10px;  
+  }
+
+.container p{
+              margin-bottom:40px;
+            }
+ 
+.input-row{
+		display:flex;
+		justify-content:space-between;
+		margin-bottom:20px;
+}
+
+.input-row .input-group{
+      flex-basis:45%;
+}
+input{
+     width:100%;
+     border:none;
+     border-bottom:1px solid #ccc;
+	  outline:none;
+	  padding-bottom:5px;
+}
+textarea{
+	width:100%;
+	border:1px solid #ccc;
+	outline:none;
+	padding:10px;
+	box-sizing:border-box;
+}
+label{
+   margin-bottom:6px;
+	display:block;
+	color:#1c00b5;
+}
+button{
+	background:orange;
+	width:100px;
+	border:none;
+	outline:none;	
+	color:black;
+	height:35px;
+	border-radius:30px;
+	margin-top:20px;
+   box-shadow:0px 5px 15px 0px rgba(20,0,181,0.3);
+}
+.contact-left h3{
+	color:orange;
+	font-weight:600;
+	margin-bottom:30px;
+}
+.contact-right h3{
+	font-weight:600;
+	margin-bottom:30px;
+}
+tr td:first-child{
+	padding-right:20px;
+}
+tr td{
+	padding-top:20px;
+}
+</style>
+</head>
+<script type="text/javascript">
+  
+            function Confirmation(){
+               var Val = confirm("send your Request?");
+               if( Val == true ){
+                  document.write ("request Successfuly sent!");
+                  return true;
+               }
+               else{
+                  document.write ("NOT  Submitted!");
+                  return false;
+               }
+            }
+  
+      </script> 
+<body>
+      <div class="main"> 
+   <div class="navbar"> 
+    <div class="menu">
+     <ul> 
+      <li><a href="Home.html">HOME</a></li> 
+      <li><a href="ABOUT.html">ABOUT</a></li> 
+      <li><a href="SERVICE.html">SERVICE</a></li> 
+      <li><a href="CONTACT.html">CONTACT</a></li> 
+      <li><a href="FEEDBACK.html">FEEDBACK</a></li>
+     </ul> 
+    </div> 
+    </div><hr>
+
+<div class="container">
+	<h1>connect with us:</h1>
+	<p>we would love to respond to your queries and help you succeed, <br> feel free to get in touch with us.</p>
+		
+    <div class="contact-box">
+       <div class="contact-left">
+       <h3>Send your request</h3>
+      <form>
+     <div class="input-row">
+     <div class="input-group">
+           <lable>Name</lable>
+          <input type="text" placeholder="John Amendo">
+       </div>
+      <div class="input-group">
+     <lable>Phone</lable>
+      <input type="text" placeholder="+1 412 520 3231">
+        </div>
+						
+
+    </div>
+   <div class="input-row">
+   <div class="input-group">
+  <lable>Email</lable>
+  <input type="email"   placeholder="johnamendogm@gmail.com">
+       </div>
+      <div class="input-group">
+     <lable>subject</lable>
+    <input type="text" placeholder="Product Demo">
+                  </div>
+						
+
+	</div>
+													
+    <labael>Massage</labael>
+   <textarea rows="5" placeholder="Your Massage"></textarea>
+							
+  <button type="submit" onclick="Confirmation();">SEND</button>
+   </form>
+   </div>
+
+  <div class="contact-right">
+  <h3>Reach Us </h3>
+
+ <table>
+        <tr>
+       <td>Email</td>
+     <td>Health&Fitnessgym@gmail.com</td>
+      </tr> 	           
+     <tr>
+   <td>Phone</td>
+   <td>+1 012 345 6789</td>
+    </tr>
+    <tr>
+   <td>Address</td>
+  <td>Head office:202,Trade avenue,2nd floor,Rajarampuri,Kolhapur.
+  </td>
+  </tr>
+  </table>
+		
+    </div>
+     </div>
+     </div>
+
+
+
+</body>
+</html>
+

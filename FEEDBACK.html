@@ -1,0 +1,185 @@
+<html>
+ <head> 
+  <style>
+  *{
+  margin: 0;
+   padding: 0;
+    }
+
+.main{
+  width:100%;
+  background:grey;
+ background-position:center;
+ background-size:cover;
+ height:140vh;
+   
+}
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a{
+    text-decoration:none;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+}
+
+ul li a:hover{
+    color: orange;
+    }
+    .search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+    }
+
+  
+         h1{
+             color:orange;
+             text-align:center;
+
+            }
+.form{
+   width: 360px;
+    height: 550px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8)50%,rgba(0,0,0,0.8)50%);
+    top: -20px;
+     border-radius: 10px;
+    padding: 25px;
+    margin-left: 500px;
+        }
+
+  .form input{
+    widtform input{
+    width: 260px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid orange;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color:white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+  h: 240px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid orange;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color:white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+::placeholder{
+    color:white;
+    font-family: Arial;
+}
+.form lable{
+     padding: 44px;
+               font-size: 23px; 
+               color: orange; 
+               padding-left: 4px;
+
+                }
+ .form textarea{
+               height:160px;
+               background-color: transparent;
+              color:white; 
+              width: 280px;
+                      }
+ .btnn{
+
+    width: 100px;
+    height: 40px;
+    background-color: orange;
+    border-radius: 10px;
+    }
+.btnn:hover{
+      background:white;
+      color:orange
+                  }
+
+
+         
+</style> 
+  <script type="text/javascript">
+  
+            function Confirmation(){
+               var Val = confirm("submit your feedback ?");
+               if( Val == true ){
+                  document.write ("Feedback Successfuly submitted!");
+                  return true;
+               }
+               else{
+                  document.write ("NOT  Submitted!");
+                  return false;
+               }
+            }
+  
+      </script> 
+ </head> 
+ <body> 
+    <div class="main">
+   <div class="navbar"> 
+    <div class="menu"> 
+     <ul> 
+      <li><a href="Home.html">HOME</a></li> 
+      <li><a href="ABOUT.html">ABOUT</a></li> 
+      <li><a href="SERVICE.html">SERVICE</a></li> 
+      <li><a href="CONTACT.html">CONTACT</a></li> 
+      <li><a href="FEEDBACK.html">FEEDBACK</a></li> 
+     </ul> 
+    </div> 
+   </div> 
+   <hr> 
+   <div class="form"> 
+    <h1>Feedback</h1> 
+    <input type="text" name="name" placeholder="Enter Name"> 
+    <input type="text." name="lmane" placeholder="Enter Last Name"> 
+    <input type=" text  " name=" Mobile " placeholder=" Enter Mobile No"> 
+    <br> 
+    <br> 
+    <lable for="message">
+      Message 
+    </lable> 
+    <textarea id="message" placeholder="Write your message"></textarea> 
+    <br> 
+    <br> 
+    
+    <button class="btnn" onclick="Confirmation();">submit</button>
+   
+   </div> 
+  </div>
+ </body>
+</html>
+Reply
+Forward

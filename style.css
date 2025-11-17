@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+  width:100%;
+  background:grey;
+ background-position:center;
+ background-size:cover;
+ height:181vh;
+   
+}
+.navbar{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    }
+    ul li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul li a{
+    text-decoration:none;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+}
+
+ul li a:hover{
+    color: orange;
+    }
+    .search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+}
+
+
+
+.content{
+    width: 1200px;
+    height: auto;
+    margin: auto;
+    color: white;
+    position: relative;
+}
+
+h2{
+    padding-left: 15px;
+    font-family: Arial;
+    font:bold;
+    font-size:40px;
+    
+}
+.content h1{
+    font-family: 'Times New Roman';
+    font-size: 60px;
+    padding-left: 30px;
+    margin-top: 2%;
+    letter-spacing: 2px;
+}
+
+
+.content span{
+    color:orange;
+    font-size: 65px
+}
+
+
+.list ol li{
+        font-family:fantasy;
+        padding-left: 20px;
+        font-size:25px;
+        margin-top: 3%;
+       }
+ .list ol li:hover{
+                         color:orange;
+                      }
+
+.form{
+    width: 300px;
+    height: 560px;
+    background: linear-gradient(to top, rgba(0,0,0,0.8)50%,rgba(0,0,0,0.8)50%);
+    position: absolute;
+    top: -20px;
+    left: 850px;
+     border-radius: 10px;
+    padding: 25px;
+}
+.form h2{
+    width: 250px;
+    font-family: sans-serif;
+    text-align: center;
+    color: orange;
+    font-size: 23px;
+    background-color:white;
+    margin: 3px;
+    padding: 9px;
+}
+.form input{
+    widtform input{
+    width: 240px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid orange;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color:white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+
+h: 240px;
+    height: 35px;
+    background: transparent;
+    border-bottom: 1px solid orange;
+    border-top: none;
+    border-right: none;
+    border-left: none;
+    color:white;
+    font-size: 15px;
+    letter-spacing: 1px;
+    margin-top: 30px;
+    font-family: sans-serif;
+}
+
+::placeholder{
+    color:white;
+    font-family: Arial;
+}
+.btnn{
+    width: 280px;
+    height: 40px;
+    background: orange;
+    border: none;
+    margin-top: 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    color: white;
+    transition: 0.4s ease;
+}
+.btnn:hover{
+    background:white;
+    color: orange;
+}
+
+.btnn a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+.form .link{
+    font-family: Arial;
+    font-size: 17px;
+    padding-top: 20px;
+    text-align: center;
+}
+form .link a{
+    text-decoration: none;
+    color: orange;
+}
+.liw{
+    padding-top: 15px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+icons a{
+    text-decoration: none;
+    color:white;
+    
+          }
+.icons ion-icon{
+    color: white;
+    font-size: 30px;
+    padding-left: 40px;
+    padding-top: 5px;
+    
+}
+.icons ion-icon:hover{
+    color: orange;
+}
+
+footer{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+    background:#111;
+    height:250px;
+    width:100%;
+    color:#fff;
+    margin-bottom: -380px;
+   padding: 1rem;
+            }
+.footer-content{
+       display:flex;
+       align-items:center;
+        justify-content:center;
+        flex-direction:column;
+        
+                  }
+  h3{
+                font-size:25px;
+                }
+
+.navbar2{
+    width: 1200px;
+    height: 75px;
+    margin: auto;
+}
+
+.menu2{
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+ul2{
+    float: left;
+    justify-content: center;
+    align-items: center;
+    margin-left: 80px;
+    }
+    ul2 li{
+    list-style: none;
+    margin-left: 62px;
+    margin-top: 27px;
+    font-size: 14px;
+}
+ul2 li a{
+    text-decoration:none;
+    color: white;
+    font-family: Arial;
+    font-weight: bold;
+}
+
+ul2 li a:hover{
+    color: orange;
+    }
+    .search{
+    width: 330px;
+    float: left;
+    margin-left: 270px;
+}
+h4{
+    padding-bottom: 45px;
+    font-size: 20px;
+    padding-right: 200px;
+    }
+h5{
+    margin-top: -110px;
+    margin-left: 500px;
+    font-size: 20px;
+    color: white;
+
+   }
+   
